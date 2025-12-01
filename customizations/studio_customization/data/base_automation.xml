@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+  <record id="configure_automation_095276a9-465f-4a14-96eb-61fb956a6825" model="base.automation" context="{'studio': True}">
+    <field name="model_id" ref="contact_relationship_5268611c-c591-40a6-8dca-9e38f713f6ef"/>
+    <field name="action_server_ids" eval="[(6, 0, [ref('execute_code_1c5a3ed2-e01d-492f-bb54-b3b87b893915')])]"/>
+    <field name="trigger">on_create</field>
+    <field name="name">Configure Automation</field>
+  </record>
+  <record id="related_summary_d3755e70-1dc0-48c7-b9c7-80978d258a0f" model="base.automation" context="{'studio': True}">
+    <field name="model_id" ref="contact_relationship_5268611c-c591-40a6-8dca-9e38f713f6ef"/>
+    <field name="action_server_ids" eval="[(6, 0, [ref('execute_code_5b5f1b9b-fdf1-4fdc-9d15-4738fd4bfd0a')])]"/>
+    <field name="trigger">on_create</field>
+    <field name="name">Related summary</field>
+  </record>
+</odoo>

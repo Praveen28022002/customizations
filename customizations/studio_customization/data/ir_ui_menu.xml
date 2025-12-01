@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+  <record id="contacts_contact_rel_fa64f6e1-17df-445f-80dd-96c6ba52676d" model="ir.ui.menu" context="{'studio': True}">
+    <field name="action" ref="contact_relationship_91e1d6fb-2430-4768-9218-ca799304821e"/>
+    <field name="name">Contact Relationship</field>
+    <field name="parent_id" ref="contacts.menu_contacts"/>
+    <field name="sequence">3</field>
+  </record>
+</odoo>

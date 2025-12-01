@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+  <record id="relational_line_grou_329d09ec-4e9a-4038-a354-dfa2e2609a1d" model="ir.model.access" context="{'studio': True}">
+    <field name="group_id" ref="base.group_system"/>
+    <field name="model_id" ref="relational_line_4faeda41-66d0-4c6f-ac75-6991a658125f"/>
+    <field name="name">Relational Line group_system</field>
+    <field name="perm_create" eval="True"/>
+    <field name="perm_read" eval="True"/>
+    <field name="perm_unlink" eval="True"/>
+    <field name="perm_write" eval="True"/>
+  </record>
+  <record id="relational_line_grou_e2fbc2c4-2552-4419-9eb0-4dfedab23bfe" model="ir.model.access" context="{'studio': True}">
+    <field name="group_id" ref="base.group_user"/>
+    <field name="model_id" ref="relational_line_4faeda41-66d0-4c6f-ac75-6991a658125f"/>
+    <field name="name">Relational Line group_user</field>
+    <field name="perm_create" eval="True"/>
+    <field name="perm_read" eval="True"/>
+    <field name="perm_write" eval="True"/>
+  </record>
+  <record id="contact_relationship_6529d595-b2f5-4702-b907-53db490d613a" model="ir.model.access" context="{'studio': True}">
+    <field name="group_id" ref="base.group_system"/>
+    <field name="model_id" ref="contact_relationship_5268611c-c591-40a6-8dca-9e38f713f6ef"/>
+    <field name="name">Contact Relationship group_system</field>
+    <field name="perm_create" eval="True"/>
+    <field name="perm_read" eval="True"/>
+    <field name="perm_unlink" eval="True"/>
+    <field name="perm_write" eval="True"/>
+  </record>
+  <record id="contact_relationship_23055bd4-112d-44b2-981e-43e5bc87951f" model="ir.model.access" context="{'studio': True}">
+    <field name="group_id" ref="base.group_user"/>
+    <field name="model_id" ref="contact_relationship_5268611c-c591-40a6-8dca-9e38f713f6ef"/>
+    <field name="name">Contact Relationship group_user</field>
+    <field name="perm_create" eval="True"/>
+    <field name="perm_read" eval="True"/>
+    <field name="perm_write" eval="True"/>
+  </record>
+</odoo>

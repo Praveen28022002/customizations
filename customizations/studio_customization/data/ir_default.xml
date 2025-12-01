@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+  <record id="active_relational_li_9527866c-f02c-4882-abd9-7952d447acee" model="ir.default" context="{'studio': True}">
+    <field name="field_id" ref="active_relational_li_35dee706-f8f4-48da-ad58-32c2ebb3d5d6"/>
+    <field name="json_value">true</field>
+  </record>
+  <record id="sequence_relational__00d20937-5f5c-4d04-9865-58ad7c72cf28" model="ir.default" context="{'studio': True}">
+    <field name="field_id" ref="sequence_relational__39b8a7f3-493d-42ea-9a03-87ab45b579d6"/>
+    <field name="json_value">10</field>
+  </record>
+  <record id="active_contact_relat_090b00c0-5331-4bf9-ba36-2f6d5e1e1e15" model="ir.default" context="{'studio': True}">
+    <field name="field_id" ref="active_contact_relat_2f5e4103-8d5e-434b-a554-e82a36917047"/>
+    <field name="json_value">true</field>
+  </record>
+  <record id="sequence_contact_rel_eb76c955-c0ec-4ec6-8b56-80d941716ec7" model="ir.default" context="{'studio': True}">
+    <field name="field_id" ref="sequence_contact_rel_19aa5783-b8dc-4195-95aa-34fc3217090b"/>
+    <field name="json_value">10</field>
+  </record>
+</odoo>

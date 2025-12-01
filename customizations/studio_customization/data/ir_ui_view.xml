@@ -1,0 +1,186 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+  <record id="odoo_studio_res_part_1b7b3d47-26e6-4af2-8cbc-5c8d70d3ef71" model="ir.ui.view" context="{'studio': True}">
+    <field name="arch" type="xml">
+      <data>
+        <xpath expr="/form//div[@name='warning_tax']" position="before">
+          <header/>
+        </xpath>
+        <xpath expr="/form//field[@name='parent_id']" position="after">
+          <field name="x_studio_related_company" invisible="company_type == &quot;company&quot;">
+            <list string="Companies" decoration-muted="not active">
+              <field name="sequence" widget="handle"/>
+              <field name="logo" invisible="not logo" widget="image" options="{'size': [24, 24], 'img_class': 'o_avatar rounded'}" width="30" nolabel="1"/>
+              <field name="name"/>
+              <field name="partner_id" required="0" column_invisible="True"/>
+              <field name="child_ids" widget="many2many_tags" options="{'color_field': 'color'}" column_invisible="True"/>
+            </list>
+          </field>
+        </xpath>
+        <xpath expr="/form//field[@name='parent_id']" position="attributes">
+          <attribute name="invisible">True</attribute>
+        </xpath>
+        <xpath expr="/form/sheet/group/group[2]/field[@name='function']" position="before">
+          <field name="x_studio_relationships">
+            <list default_order="x_studio_sequence asc,id desc">
+              <field name="x_studio_sequence" widget="handle"/>
+              <field name="x_studio_display_line" optional="show"/>
+            </list>
+          </field>
+        </xpath>
+      </data>
+    </field>
+    <field name="inherit_id" ref="base.view_partner_form"/>
+    <field name="mode">extension</field>
+    <field name="model">res.partner</field>
+    <field name="name">Odoo Studio: res.partner.form customization</field>
+    <field name="priority">160</field>
+    <field name="type">form</field>
+  </record>
+  <record id="default_list_view_fo_c5a3e33f-4e92-4a12-9a2e-1993b782f6a3" model="ir.ui.view" context="{'studio': True}">
+    <field name="arch" type="xml">
+      <list default_order="x_studio_sequence asc,id desc">
+        <field name="x_studio_sequence" widget="handle"/>
+        <field name="x_name"/>
+      </list>
+    </field>
+    <field name="model">x_relational_line</field>
+    <field name="name">Default list view for x_relational_line</field>
+    <field name="type">list</field>
+  </record>
+  <record id="default_form_view_fo_3a7eb943-0e8c-472c-9caa-ac9bf3e80ccb" model="ir.ui.view" context="{'studio': True}">
+    <field name="arch" type="xml">
+      <form>
+        <header/>
+        <sheet string="Relational Line">
+          <widget name="web_ribbon" text="Archived" bg_color="text-bg-danger" invisible="x_active"/>
+          <field name="x_active" invisible="1"/>
+          <div class="oe_title">
+            <h1>
+              <field name="x_name" required="1" placeholder="Name..."/>
+            </h1>
+          </div>
+          <group name="studio_group_c8e073">
+            <group name="studio_group_c8e073_left"/>
+            <group name="studio_group_c8e073_right"/>
+          </group>
+        </sheet>
+        <chatter/>
+      </form>
+    </field>
+    <field name="model">x_relational_line</field>
+    <field name="name">Default form view for x_relational_line</field>
+    <field name="type">form</field>
+  </record>
+  <record id="default_search_view__cc46a76a-86f6-43a7-ad3e-a7afe6c2b9fc" model="ir.ui.view" context="{'studio': True}">
+    <field name="arch" type="xml">
+      <search>
+        <field name="x_name"/>
+        <separator/>
+        <filter string="Archived" name="archived_x_relational_line" domain="[['x_active', '=', False]]"/>
+        <separator/>
+      </search>
+    </field>
+    <field name="model">x_relational_line</field>
+    <field name="name">Default search view for x_relational_line</field>
+    <field name="type">search</field>
+  </record>
+  <record id="odoo_studio_default__0c3a9cb1-8467-43c7-a655-83fece4d4743" model="ir.ui.view" context="{'studio': True}">
+    <field name="arch" type="xml">
+      <data>
+        <xpath expr="/form//group[@name='studio_group_c8e073_left']" position="inside">
+          <field name="x_studio_relationship_type"/>
+          <field name="x_studio_related_contact_1"/>
+          <field name="x_studio_parent_contact"/>
+        </xpath>
+      </data>
+    </field>
+    <field name="inherit_id" ref="default_form_view_fo_3a7eb943-0e8c-472c-9caa-ac9bf3e80ccb"/>
+    <field name="mode">extension</field>
+    <field name="model">x_relational_line</field>
+    <field name="name">Odoo Studio: Default form view for x_relational_line customization</field>
+    <field name="priority">99</field>
+    <field name="type">form</field>
+  </record>
+  <record id="default_list_view_fo_b05f9fa6-31fe-45ab-9f6e-3513230c727d" model="ir.ui.view" context="{'studio': True}">
+    <field name="arch" type="xml">
+      <list default_order="x_studio_sequence asc,id desc">
+        <field name="x_studio_sequence" widget="handle"/>
+        <field name="x_name"/>
+      </list>
+    </field>
+    <field name="model">x_contact_relationship</field>
+    <field name="name">Default list view for x_contact_relationship</field>
+    <field name="type">list</field>
+  </record>
+  <record id="default_form_view_fo_0f02caa6-c326-4f4f-912f-a470da6aec6f" model="ir.ui.view" context="{'studio': True}">
+    <field name="arch" type="xml">
+      <form>
+        <header/>
+        <sheet string="Contact Relationship">
+          <widget name="web_ribbon" text="Archived" bg_color="text-bg-danger" invisible="x_active"/>
+          <field name="x_active" invisible="1"/>
+          <div class="oe_title">
+            <h1>
+              <field name="x_name" required="1" placeholder="Name..."/>
+            </h1>
+          </div>
+          <group name="studio_group_1beed9">
+            <group name="studio_group_1beed9_left"/>
+            <group name="studio_group_1beed9_right"/>
+          </group>
+        </sheet>
+        <chatter/>
+      </form>
+    </field>
+    <field name="model">x_contact_relationship</field>
+    <field name="name">Default form view for x_contact_relationship</field>
+    <field name="type">form</field>
+  </record>
+  <record id="default_search_view__a00b38d5-f6c9-4ccd-9939-5a207159acd4" model="ir.ui.view" context="{'studio': True}">
+    <field name="arch" type="xml">
+      <search>
+        <field name="x_name"/>
+        <separator/>
+        <filter string="Archived" name="archived_x_contact_relationship" domain="[['x_active', '=', False]]"/>
+        <separator/>
+      </search>
+    </field>
+    <field name="model">x_contact_relationship</field>
+    <field name="name">Default search view for x_contact_relationship</field>
+    <field name="type">search</field>
+  </record>
+  <record id="odoo_studio_default__5bfc6924-8bac-463b-a1e2-2da64e29fa75" model="ir.ui.view" context="{'studio': True}">
+    <field name="arch" type="xml">
+      <data>
+        <xpath expr="/form//group[@name='studio_group_1beed9_left']" position="inside">
+          <field name="x_studio_contact"/>
+          <field name="x_studio_relationship"/>
+          <field name="x_studio_related_to"/>
+          <field name="x_studio_display_line"/>
+        </xpath>
+      </data>
+    </field>
+    <field name="inherit_id" ref="default_form_view_fo_0f02caa6-c326-4f4f-912f-a470da6aec6f"/>
+    <field name="mode">extension</field>
+    <field name="model">x_contact_relationship</field>
+    <field name="name">Odoo Studio: Default form view for x_contact_relationship customization</field>
+    <field name="priority">99</field>
+    <field name="type">form</field>
+  </record>
+  <record id="odoo_studio_res_part_85b515b6-f507-42b5-98d0-a78fe41a2936" model="ir.ui.view" context="{'studio': True}">
+    <field name="arch" type="xml">
+      <data>
+        <xpath expr="/list//field[@name='country_id']" position="after">
+          <field optional="show" name="x_studio_related_summary"/>
+        </xpath>
+      </data>
+    </field>
+    <field name="inherit_id" ref="base.view_partner_tree"/>
+    <field name="mode">extension</field>
+    <field name="model">res.partner</field>
+    <field name="name">Odoo Studio: res.partner.list customization</field>
+    <field name="priority">160</field>
+    <field name="type">list</field>
+  </record>
+</odoo>

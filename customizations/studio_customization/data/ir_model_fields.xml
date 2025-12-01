@@ -1,0 +1,187 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<odoo>
+  <record id="new_many2many_contac_01ff523d-b00b-4837-ae68-24898a24f621" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">many2many</field>
+    <field name="copied" eval="True"/>
+    <field name="field_description">Related Company</field>
+    <field name="model">res.partner</field>
+    <field name="model_id" ref="base.model_res_partner"/>
+    <field name="name">x_studio_related_company</field>
+    <field name="on_delete" eval="False"/>
+    <field name="relation">res.company</field>
+    <field name="relation_table">x_res_company_res_partner_rel</field>
+  </record>
+  <record id="description_relation_385f66b4-d9b7-4a16-992c-862c83ecccde" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">char</field>
+    <field name="copied" eval="True"/>
+    <field name="field_description">Description</field>
+    <field name="model">x_relational_line</field>
+    <field name="model_id" ref="relational_line_4faeda41-66d0-4c6f-ac75-6991a658125f"/>
+    <field name="name">x_name</field>
+    <field name="on_delete" eval="False"/>
+    <field name="required" eval="True"/>
+    <field name="tracking">1</field>
+    <field name="translate">standard</field>
+  </record>
+  <record id="active_relational_li_35dee706-f8f4-48da-ad58-32c2ebb3d5d6" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">boolean</field>
+    <field name="copied" eval="True"/>
+    <field name="field_description">Active</field>
+    <field name="model">x_relational_line</field>
+    <field name="model_id" ref="relational_line_4faeda41-66d0-4c6f-ac75-6991a658125f"/>
+    <field name="name">x_active</field>
+    <field name="on_delete" eval="False"/>
+    <field name="tracking">1</field>
+  </record>
+  <record id="sequence_relational__39b8a7f3-493d-42ea-9a03-87ab45b579d6" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">integer</field>
+    <field name="copied" eval="True"/>
+    <field name="field_description">Sequence</field>
+    <field name="model">x_relational_line</field>
+    <field name="model_id" ref="relational_line_4faeda41-66d0-4c6f-ac75-6991a658125f"/>
+    <field name="name">x_studio_sequence</field>
+    <field name="on_delete" eval="False"/>
+  </record>
+  <record id="new_selection_relati_24114fc2-a8e5-47f5-8eee-620971feb153" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">selection</field>
+    <field name="copied" eval="True"/>
+    <field name="field_description">Relationship Type</field>
+    <field name="model">x_relational_line</field>
+    <field name="model_id" ref="relational_line_4faeda41-66d0-4c6f-ac75-6991a658125f"/>
+    <field name="name">x_studio_relationship_type</field>
+    <field name="on_delete" eval="False"/>
+    <field name="selection">[('Father', 'Father'), ('Mother', 'Mother'), ('Brother', 'Brother'), ('Sister', 'Sister'), ('Friend', 'Friend')]</field>
+  </record>
+  <record id="new_many2one_relatio_06aae998-a5bd-4827-aefb-2398ccc73604" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">many2one</field>
+    <field name="copied" eval="True"/>
+    <field name="model">x_relational_line</field>
+    <field name="model_id" ref="relational_line_4faeda41-66d0-4c6f-ac75-6991a658125f"/>
+    <field name="name">x_studio_related_contact</field>
+    <field name="relation">res.partner</field>
+  </record>
+  <record id="new_many2one_relatio_59ab00c4-957b-48e3-b126-a326014c6d8a" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">many2one</field>
+    <field name="copied" eval="True"/>
+    <field name="field_description">Related Contact</field>
+    <field name="model">x_relational_line</field>
+    <field name="model_id" ref="relational_line_4faeda41-66d0-4c6f-ac75-6991a658125f"/>
+    <field name="name">x_studio_related_contact_1</field>
+    <field name="relation">res.partner</field>
+  </record>
+  <record id="new_many2one_relatio_caac51a5-9a1f-4972-984f-22968ecee379" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">many2one</field>
+    <field name="copied" eval="True"/>
+    <field name="field_description">Parent Contact</field>
+    <field name="model">x_relational_line</field>
+    <field name="model_id" ref="relational_line_4faeda41-66d0-4c6f-ac75-6991a658125f"/>
+    <field name="name">x_studio_parent_contact</field>
+    <field name="relation">res.partner</field>
+  </record>
+  <record id="new_many2many_contac_7400d83e-2e45-4504-8161-c898e716fc64" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">many2many</field>
+    <field name="copied" eval="True"/>
+    <field name="field_description">New Many2Many</field>
+    <field name="model">res.partner</field>
+    <field name="model_id" ref="base.model_res_partner"/>
+    <field name="name">x_studio_many2many_field_9c6_1jbcb561a</field>
+    <field name="on_delete" eval="False"/>
+    <field name="relation">x_relational_line</field>
+    <field name="relation_table">x_res_partner_x_relational_line_rel</field>
+  </record>
+  <record id="description_contact__fd1189a2-385c-474b-bd32-12cf5c481e7d" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">char</field>
+    <field name="copied" eval="True"/>
+    <field name="field_description">Description</field>
+    <field name="model">x_contact_relationship</field>
+    <field name="model_id" ref="contact_relationship_5268611c-c591-40a6-8dca-9e38f713f6ef"/>
+    <field name="name">x_name</field>
+    <field name="on_delete" eval="False"/>
+    <field name="required" eval="True"/>
+    <field name="tracking">1</field>
+    <field name="translate">standard</field>
+  </record>
+  <record id="active_contact_relat_2f5e4103-8d5e-434b-a554-e82a36917047" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">boolean</field>
+    <field name="copied" eval="True"/>
+    <field name="field_description">Active</field>
+    <field name="model">x_contact_relationship</field>
+    <field name="model_id" ref="contact_relationship_5268611c-c591-40a6-8dca-9e38f713f6ef"/>
+    <field name="name">x_active</field>
+    <field name="on_delete" eval="False"/>
+    <field name="tracking">1</field>
+  </record>
+  <record id="sequence_contact_rel_19aa5783-b8dc-4195-95aa-34fc3217090b" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">integer</field>
+    <field name="copied" eval="True"/>
+    <field name="field_description">Sequence</field>
+    <field name="model">x_contact_relationship</field>
+    <field name="model_id" ref="contact_relationship_5268611c-c591-40a6-8dca-9e38f713f6ef"/>
+    <field name="name">x_studio_sequence</field>
+    <field name="on_delete" eval="False"/>
+  </record>
+  <record id="new_many2one_contact_cbe03774-e96e-4c38-9449-ae9fda589126" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">many2one</field>
+    <field name="copied" eval="True"/>
+    <field name="field_description">Contact</field>
+    <field name="model">x_contact_relationship</field>
+    <field name="model_id" ref="contact_relationship_5268611c-c591-40a6-8dca-9e38f713f6ef"/>
+    <field name="name">x_studio_contact</field>
+    <field name="relation">res.partner</field>
+  </record>
+  <record id="new_many2one_contact_1ed9d823-69aa-4291-a24a-ff2088df53e1" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">many2one</field>
+    <field name="copied" eval="True"/>
+    <field name="field_description">Related to</field>
+    <field name="model">x_contact_relationship</field>
+    <field name="model_id" ref="contact_relationship_5268611c-c591-40a6-8dca-9e38f713f6ef"/>
+    <field name="name">x_studio_related_to</field>
+    <field name="relation">res.partner</field>
+  </record>
+  <record id="new_selection_contac_06881d9b-74b4-49d0-89f7-123f73d6814c" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">selection</field>
+    <field name="copied" eval="True"/>
+    <field name="field_description">Relationship</field>
+    <field name="model">x_contact_relationship</field>
+    <field name="model_id" ref="contact_relationship_5268611c-c591-40a6-8dca-9e38f713f6ef"/>
+    <field name="name">x_studio_relationship</field>
+    <field name="on_delete" eval="False"/>
+    <field name="selection">[('Father', 'Father'), ('Mother', 'Mother'), ('Son', 'Son'), ('Daughter', 'Daughter'), ('Brother', 'Brother'), ('Sister', 'Sister'), ('Spouse', 'Spouse')]</field>
+  </record>
+  <record id="new_one2many_contact_6f0abd76-89c0-44e7-8bfe-dd4164869089" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">one2many</field>
+    <field name="field_description">Relationships</field>
+    <field name="model">res.partner</field>
+    <field name="model_id" ref="base.model_res_partner"/>
+    <field name="name">x_studio_relationships</field>
+    <field name="on_delete" eval="False"/>
+    <field name="relation">x_contact_relationship</field>
+    <field name="relation_field">x_studio_contact</field>
+  </record>
+  <record id="new_text_contact_rel_c44f7cd2-5b99-4161-9f89-fad4ee3b9ae2" model="ir.model.fields" context="{'studio': True}">
+    <field name="compute"><![CDATA[for record in self:
+    record['x_studio_display_line'] = (
+        (record.x_studio_contact.name or '') 
+        + " / " + (record.x_studio_relationship or '') 
+        + " / " + (record.x_studio_related_to.name or '')
+    )
+]]></field>
+    <field name="ttype">char</field>
+    <field name="depends">x_studio_contact, x_studio_relationship, x_studio_related_to</field>
+    <field name="field_description">Display Line</field>
+    <field name="model">x_contact_relationship</field>
+    <field name="model_id" ref="contact_relationship_5268611c-c591-40a6-8dca-9e38f713f6ef"/>
+    <field name="name">x_studio_display_line</field>
+    <field name="on_delete" eval="False"/>
+    <field name="readonly" eval="True"/>
+  </record>
+  <record id="new_text_contact_2e9f540e-5bb1-408c-b678-45a1fdd5a8c0" model="ir.model.fields" context="{'studio': True}">
+    <field name="ttype">char</field>
+    <field name="copied" eval="True"/>
+    <field name="field_description">Related Summary</field>
+    <field name="model">res.partner</field>
+    <field name="model_id" ref="base.model_res_partner"/>
+    <field name="name">x_studio_related_summary</field>
+    <field name="on_delete" eval="False"/>
+  </record>
+</odoo>
